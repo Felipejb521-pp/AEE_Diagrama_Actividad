@@ -21,7 +21,7 @@ Una actividad es la acción no interrumpible de los objetos. Una actividad puede
 | Nodos de decisión | Evalúa una condición y solo una de las rutas salientes se activa, se usa para elegir una sola ruta, por ejemplo pago aceptado o rechazado. |
 | Nodo de sincronización | Espera a que todos los flujos entrantes terminen para poder empezar, se puede asegurar para asegurar que un archivo ha sido creado y enviado antes de dar el visto bueno final. |
 
-![][bifuracion](img/bifurcacion.png)
+![Diagrama de Bifurcación y Decisión UML]([https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/UML_Activity_Control_Nodes.svg/400px-UML_Activity_Control_Nodes.svg.png](https://github.com/Felipejb521-pp/-EDD_UML_Jimenez_Felipe_Eugui_Guillermo/blob/main/img/bifurcacion.png?raw=true)
 
 ---
 **Rombo y Barra:**
